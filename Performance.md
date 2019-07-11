@@ -20,4 +20,10 @@ When it comes to retrieval, AutoDB is by far superior though, as it has O(log n)
 Another benchmark with ~350,000 dataclasses:
 
 AutoDB:
- - TODO:
+ - Inserting all of the items: ~18.25 seconds.
+ - Searching for "GeIL" memory: ~0.087 seconds.
+
+TinyDB:
+ - Inserting all of the items as dictionaries: ~2 seconds.
+ - Inserting all of the items including the conversion to dictionaries: ~17.74 seconds.
+ - Searching for "GeIL" memory: ~2.88 seconds.
