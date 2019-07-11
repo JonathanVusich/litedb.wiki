@@ -16,3 +16,8 @@ TinyDB:
 As you can see, TinyDB is much, much faster at inserting if you are using regular dictionaries. However, as soon as you want to store something more complicated in your database, that edge disappears almost entirely.
 
 When it comes to retrieval, AutoDB is by far superior though, as it has O(log n) retrieval times compared to the O(n) retrieval time for TinyDB. If you were to convert the TinyDB dictionary back into a dataclass, the contrast would be even more stark.
+
+Another benchmark with ~350,000 dataclasses:
+
+AutoDB:
+ - TODO:
