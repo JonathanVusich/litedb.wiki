@@ -6,12 +6,12 @@ The dataclasses themselves were created/retrieved using the `pcpartpicker` Pytho
 
 AutoDB:
  - Inserting all of the items: ~1.7 seconds.
- - Searching for "GeIL" memory: ~0.007 seconds.
+ - Searching for "GeIL" brand memory objects: ~0.007 seconds.
 
 TinyDB:
  - Inserting all of the items as dictionaries: ~0.2 seconds.
  - Inserting all of the items including the conversion to dictionaries: ~1.6 seconds.
- - Searching for "GeIL" memory: ~0.23 seconds.
+ - Searching for "GeIL" brand memory objects: ~0.23 seconds.
 
 As you can see, TinyDB is much, much faster at inserting if you are using regular dictionaries. However, as soon as you want to store something more complicated in your database, that edge disappears almost entirely.
 
